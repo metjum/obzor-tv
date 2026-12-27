@@ -10,9 +10,9 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 
 ## What it looks like
 
-<a href="media/obzor.mp4"><img src="media/home.gif" alt="Moving through the home screen: featured films, apps, rows of posters and film details" width="100%"></a>
+<a href="media/obzor.mp4?raw=true"><img src="media/home.gif" alt="Moving through the home screen: featured films, apps, rows of posters and film details" width="100%"></a>
 
-<p align="center"><a href="media/obzor.mp4"><b>Watch the one-minute video</b></a></p>
+<p align="center"><a href="media/obzor.mp4?raw=true"><b>Download the one-minute video</b></a> (4 MB)</p>
 
 | Rows from your library | Details, without leaving the screen |
 |---|---|

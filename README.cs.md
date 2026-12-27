@@ -10,9 +10,9 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 
 ## Jak vypadá
 
-<a href="media/obzor.mp4"><img src="media/home.gif" alt="Průchod domovskou obrazovkou: vybrané filmy, aplikace, řady plakátů a detail filmu" width="100%"></a>
+<a href="media/obzor.mp4?raw=true"><img src="media/home.gif" alt="Průchod domovskou obrazovkou: vybrané filmy, aplikace, řady plakátů a detail filmu" width="100%"></a>
 
-<p align="center"><a href="media/obzor.mp4"><b>Pustit minutové video</b></a></p>
+<p align="center"><a href="media/obzor.mp4?raw=true"><b>Stáhnout minutové video</b></a> (4 MB)</p>
 
 | Řady z vaší knihovny | Detail přímo na místě |
 |---|---|
