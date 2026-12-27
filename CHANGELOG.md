@@ -4,6 +4,24 @@
 
 These are development versions. None of them has been released publicly. The first public version comes in **Q1 2027** and will be announced here.
 
+## 1.5.2
+*December 2026*
+
+**Fixed**
+- Switching between featured films no longer lets a purple light flash through.
+
+## 1.5.1
+*December 2026*
+
+**New**
+- **Sample data.** Fills the screen with a made-up library, so you can record or share your TV without showing your own films, downloads or city. It turns itself off after an hour.
+
+**Improved**
+- Square app icons fill the whole tile.
+
+**Fixed**
+- Posters no longer stay blank after changing the look.
+
 ## 1.5.0
 *December 2026*
 

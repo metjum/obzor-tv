@@ -10,13 +10,15 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 
 ## Jak vypadá
 
-<img src="media/home.png" alt="Domovská obrazovka s vybraným filmem, tlačítkem pro pokračování a řadou aplikací" width="100%">
+<a href="media/obzor.mp4"><img src="media/home.gif" alt="Průchod domovskou obrazovkou: vybrané filmy, aplikace, řady plakátů a detail filmu" width="100%"></a>
+
+<p align="center"><a href="media/obzor.mp4"><b>Pustit minutové video</b></a></p>
 
 | Řady z vaší knihovny | Detail přímo na místě |
 |---|---|
 | <img src="media/rows.png" alt="Řady plakátů"> | <img src="media/details.png" alt="Boční panel s detailem filmu, herci a možnostmi přehrání"> |
 
-<sub>Obrázky jsou z vestavěného náhledu. Filmy a aplikace na nich jsou smyšlené.</sub>
+<sub>Obrázky a video jsou z vestavěného náhledu. Filmy a aplikace v nich jsou smyšlené.</sub>
 
 ## Co umí
 
@@ -38,9 +40,11 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 - Pomalé obrázky z knihovny, stěna plakátů, nebo velké hodiny
 - V noci se sám ztlumí
 
+<img src="media/screensaver.png" alt="Spořič s krajinou z filmu, jeho názvem a velkými hodinami" width="100%">
+
 ## Upravte si ho v Obzor Studiu
 
-<img src="media/studio.png" alt="Obzor Studio v prohlížeči, vlevo vzhledy a vpravo živý náhled televize" width="100%">
+<img src="media/studio.gif" alt="Obzor Studio v prohlížeči. Kliknutí na vzhled vlevo změní náhled televize vpravo" width="100%">
 
 Editor běží přímo v televizi. Na počítači nebo telefonu ve stejné síti otevřete jeho adresu, opište kód z televize a můžete začít. Nic se neinstaluje.
 
@@ -65,7 +69,7 @@ Dál potřebujete **Plex Media Server** a v televizi aplikaci Plex. **Synology N
 
 ## Co je nového
 
-Obzor se zatím vyvíjí neveřejně a na skutečné televizi už běží. Poslední vývojová verze je **1.5.0**: živý obraz z televize na webu, angličtina a pohyblivé efekty. [Všechny poznámky k verzím](CHANGELOG.cs.md)
+Obzor se zatím vyvíjí neveřejně a na skutečné televizi už běží. Poslední vývojová verze je **1.5.2**. V posledních verzích přibyl živý obraz z televize na webu, angličtina a pohyblivé efekty. [Všechny poznámky k verzím](CHANGELOG.cs.md)
 
 ## Časté otázky
 

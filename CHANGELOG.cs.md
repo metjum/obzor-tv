@@ -4,6 +4,24 @@
 
 Tohle jsou vývojové verze, žádná z nich zatím nevyšla veřejně. První veřejná verze vyjde v **prvním čtvrtletí 2027** a oznámím ji tady.
 
+## 1.5.2
+*Prosinec 2026*
+
+**Opravy**
+- Při střídání vybraných filmů už neproblikne fialové světlo.
+
+## 1.5.1
+*Prosinec 2026*
+
+**Novinky**
+- **Ukázková data.** Na obrazovce se objeví smyšlená knihovna, takže můžete televizi natáčet nebo sdílet a neukážete svoje filmy, stahování ani město. Po hodině se samy vypnou.
+
+**Vylepšení**
+- Čtvercové ikony aplikací vyplní celou dlaždici.
+
+**Opravy**
+- Plakáty už po změně vzhledu nezůstávají prázdné.
+
 ## 1.5.0
 *Prosinec 2026*
 

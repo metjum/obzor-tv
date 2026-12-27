@@ -10,13 +10,15 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 
 ## What it looks like
 
-<img src="media/home.png" alt="Home screen with a featured film, a Continue watching button and a row of apps" width="100%">
+<a href="media/obzor.mp4"><img src="media/home.gif" alt="Moving through the home screen: featured films, apps, rows of posters and film details" width="100%"></a>
+
+<p align="center"><a href="media/obzor.mp4"><b>Watch the one-minute video</b></a></p>
 
 | Rows from your library | Details, without leaving the screen |
 |---|---|
 | <img src="media/rows.png" alt="Rows of posters"> | <img src="media/details.png" alt="Side panel with film details, cast and playback options"> |
 
-<sub>The pictures come from the built-in preview. The films and apps in them are made up.</sub>
+<sub>The pictures and the video come from the built-in preview. The films and apps in them are made up.</sub>
 
 ## What it does
 
@@ -38,9 +40,11 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 - Slow pictures from your library, a wall of posters, or a large clock
 - Dims itself at night
 
+<img src="media/screensaver.png" alt="Screensaver with a landscape from a film, its title and a large clock" width="100%">
+
 ## Make it yours with Obzor Studio
 
-<img src="media/studio.png" alt="Obzor Studio in a browser, with looks on the left and a live TV preview on the right" width="100%">
+<img src="media/studio.gif" alt="Obzor Studio in a browser. Clicking a look on the left changes the TV preview on the right" width="100%">
 
 Your TV hosts its own editor. Open its address on a computer or phone in the same network, type the code from the TV, and start changing things. Nothing to install.
 
@@ -65,7 +69,7 @@ You also need a **Plex Media Server** and the Plex app on your TV. A **Synology 
 
 ## Release notes
 
-Obzor is in private development and already runs on a real TV. The latest development version is **1.5.0**, with the live TV view, English, and moving effects. [Read all release notes](CHANGELOG.md)
+Obzor is in private development and already runs on a real TV. The latest development version is **1.5.2**. Recent versions added the live TV view, English and moving effects. [Read all release notes](CHANGELOG.md)
 
 ## Questions
 
