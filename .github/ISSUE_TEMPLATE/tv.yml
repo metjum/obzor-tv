@@ -1,0 +1,28 @@
+name: My TV / Moje televize
+description: Tell me which TV or box you would like to use Obzor on. / Napište, na které televizi byste Obzor chtěli.
+title: "[TV] "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Brand and model / Značka a model
+      placeholder: "Sony Bravia 7, TCL C745, NVIDIA Shield TV Pro…"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version / Verze Androidu
+      description: "Settings → System → About / Nastavení → Systém → Informace"
+      placeholder: "12"
+  - type: checkboxes
+    id: setup
+    attributes:
+      label: What you use / Co používáte
+      options:
+        - label: Plex
+        - label: Synology NAS
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else / Něco dalšího

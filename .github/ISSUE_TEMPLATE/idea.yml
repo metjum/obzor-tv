@@ -1,0 +1,11 @@
+name: Idea / Nápad
+description: Something you would like Obzor to do. / Co byste v Obzoru chtěli.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / Co byste chtěli?
+      description: A sentence or two about when you would use it helps most. / Nejvíc pomůže věta o tom, kdy byste to použili.
+    validations:
+      required: true
