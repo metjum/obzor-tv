@@ -10,7 +10,7 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 
 ## What it looks like
 
-<a href="media/obzor.mp4?raw=true"><img src="media/home.gif" alt="Moving through the home screen: featured films, apps, rows of posters and film details" width="100%"></a>
+<img src="media/home.png" alt="Home screen with a featured film, a Continue watching button and a row of apps" width="100%">
 
 <p align="center"><a href="media/obzor.mp4?raw=true"><b>Download the one-minute video</b></a> (4 MB)</p>
 
@@ -18,7 +18,7 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 |---|---|
 | <img src="media/rows.png" alt="Rows of posters"> | <img src="media/details.png" alt="Side panel with film details, cast and playback options"> |
 
-<sub>The pictures and the video come from the built-in preview. The films and apps in them are made up.</sub>
+<sub>Screenshots from my own TV. The video and the Obzor Studio pictures use made-up films and apps. Film artwork and app logos belong to their owners.</sub>
 
 ## What it does
 
@@ -35,6 +35,8 @@ Obzor replaces the home screen on your TV with a single page: what you are watch
 **Your home server at a glance**
 - Synology NAS storage, processor and memory, plus active downloads
 - If something goes offline, Obzor says so instead of showing old numbers
+
+<img src="media/status.png" alt="Recently added shows and a row with NAS, Plex and network status" width="100%">
 
 **A screensaver worth leaving on**
 - Slow pictures from your library, a wall of posters, or a large clock

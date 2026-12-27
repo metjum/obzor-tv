@@ -10,7 +10,7 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 
 ## Jak vypadá
 
-<a href="media/obzor.mp4?raw=true"><img src="media/home.gif" alt="Průchod domovskou obrazovkou: vybrané filmy, aplikace, řady plakátů a detail filmu" width="100%"></a>
+<img src="media/home.png" alt="Domovská obrazovka s vybraným filmem, tlačítkem pro pokračování a řadou aplikací" width="100%">
 
 <p align="center"><a href="media/obzor.mp4?raw=true"><b>Stáhnout minutové video</b></a> (4 MB)</p>
 
@@ -18,7 +18,7 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 |---|---|
 | <img src="media/rows.png" alt="Řady plakátů"> | <img src="media/details.png" alt="Boční panel s detailem filmu, herci a možnostmi přehrání"> |
 
-<sub>Obrázky a video jsou z vestavěného náhledu. Filmy a aplikace v nich jsou smyšlené.</sub>
+<sub>Snímky jsou z mojí televize. Ve videu a na obrázcích Obzor Studia jsou smyšlené filmy a aplikace. Obrázky filmů a loga aplikací patří jejich vlastníkům.</sub>
 
 ## Co umí
 
@@ -35,6 +35,8 @@ Obzor nahradí domovskou obrazovku televize jedinou stránkou: co máte rozkouka
 **Domácí server na očích**
 - Úložiště, procesor a paměť Synology NAS a probíhající stahování
 - Když něco vypadne, Obzor to řekne a neukazuje stará čísla
+
+<img src="media/status.png" alt="Nedávno přidané seriály a řádek se stavem NAS, Plexu a sítě" width="100%">
 
 **Spořič, který se vyplatí nechat běžet**
 - Pomalé obrázky z knihovny, stěna plakátů, nebo velké hodiny
